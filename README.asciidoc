@@ -2,7 +2,7 @@
 
 image:https://badges.gitter.im/johncarl81/parceler.svg[link="https://gitter.im/johncarl81/parceler?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge"]
 image:https://travis-ci.org/johncarl81/parceler.png?branch=master["Build Status", link="https://travis-ci.org/johncarl81/parceler"]
-image:https://maven-badges.herokuapp.com/maven-central/org.parceler/parceler-api/badge.svg["Maven Central", link="https://maven-badges.herokuapp.com/maven-central/org.parceler/parceler-api"]
+image:https://img.shields.io/maven-central/v/org.parceler/parceler-api["Maven Central", link="https://central.sonatype.com/artifact/org.parceler/parceler-api"]
 
 Have a question?  http://stackoverflow.com/questions/ask?tags=parceler[Ask it on StackOverflow.]
 
